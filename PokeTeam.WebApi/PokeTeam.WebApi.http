@@ -1,0 +1,6 @@
+@PokeTeam.WebApi_HostAddress = http://localhost:5082
+
+GET {{PokeTeam.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

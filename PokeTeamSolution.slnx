@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PokeAnalyzer.Grpc/PokeAnalyzer.Grpc.csproj" />
+  <Project Path="PokeTeam.Tests/PokeTeam.Tests.csproj" />
+  <Project Path="PokeTeam.WebApi/PokeTeam.WebApi.csproj" />
+</Solution>
